@@ -1,0 +1,80 @@
+I'm going to describe how to compile falltergeist under Windows 7 .
+That's the version which was preinstalled on my notebook :).
+The system is clean now and by clean I mean, that system recovery was
+performed.
+
+# Get MinGW\\
+I recommend mingw64 which can be found here http://mingw-w64.sourceforge.net/ .\\
+Specifically I recommend you this build http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/4.8.2/threads-posix/sjlj/ \\
+Or this if you have 32 bit Windows http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/4.8.2/threads-posix/sjlj/ \\
+If you want the latest build then remember that it is important that you chose posix threads and sjlj exceptions. 
+It is for 4.8 at least.\\
+Download mingw and uncompress it to a directory of your choice. \\
+Add subdirectory bin of that directory to %PATH% environment variable.
+If you exracted mingw ot c:\mingw, then you path shoud contain c:\mingw\bin now.
+# Get Msys\\
+Msys is a set of tools which will help you compile sdl. You can get it here http://sourceforge.net/projects/mingw-w64/files/External%20binary%20packages%20%28Win64%20hosted%29/MSYS%20%2832-bit%29/. Or somewhere else :).\\
+Exract msys to a directory of your choice. \\
+To launch msys run msys\msys.bat\\
+#Show msys where mingw is.\\
+Go to msys\etc and create fstab file there.\\
+Add the following line there\\
+<your_mingw_homedir> /mingw\\
+If you extracted mingw to c:\mingw then it would be\\
+c:\mingw /mingw\\
+# Get SDL 1.2 (not 2.0)
+Sdl can be found here http://libsdl.org . \\
+Download source files, you will compile the library yourself.\\
+# Compile SDL\\
+Compiling sdl should not be hard.\\
+Download sources from the official site,
+extract them to a directory of your choice and then launch msys and
+go to that directory.\\
+There execute 3 following commands\\
+./configure --prefix=/mingw\\
+make\\
+make install\\
+Then you should set %SDLDIR% environment variable to mingw home directory.\\
+c:\mingw for example.\\
+# Get already built SDL\\
+Instead of compiling SDL yourself you could just download compiled library
+but you'll have to find a proper version for your system then.\\
+You can find compiled library for 64 bit systems here
+http://sourceforge.net/projects/mingw-w64/files/External%20binary%20packages%20%28Win64%20hosted%29/SDL/ \\
+For 32 bit system it is on libsdl.org (you want development libraries for mingw32)\\
+You should extract downloaded archive to a directory of your choice and put
+path to that directory to %SDLDIR% \\
+But maybe it'll be easier to just compile the library.
+# Get cmake here http://cmake.org.\\
+Install cmake and add it's home dir to %PATH%
+# Get libfalltergeist.\\
+# Compile libfalltergeist\\
+This part is a bit tricky. libfalltergeist has zlib as a dependency. And,
+though mingw has zlib included cmake won't be able to find it.\\
+So, you'll have to show cmake where zlib is.\\
+Find file zlib.h inside your mingw distribution. Then find the dll for zlib.\\
+It can be zlib.dll or zlib1.dll or something like that.\\
+Then create build directory inside libfalltergeist, launch cmd.exe
+and go to libfalltergeist\build .\\
+Then execute the following command\\
+cmake -G"MinGW Makefiles" -DZLIB_INCLUDE_DIR:String=<path_to_directory_containing_zlib.h> -DZLIB_LIBRARY:String=<path_to_zlib_dll_file> .. \\
+For example if zlib.h is inside c:\mingw\x86_64-w64-mingw32 and zlib1.dll is inside d:\mingw\opt\bin the you should insert the following command
+cmake -G"MinGW Makefiles" -DZLIB_INCLUDE_DIR:String=c:\mingw\x86_64-w64-mingw32 -DZLIB_LIBRARY:String=d:\mingw\opt\bin\zlib1.dll .. \\
+Then execute mingw32-make \\
+If everything went fine, libfalltergeist.dll should appear in libfalltergeist\build
+# Get falltergeist\\
+# Compile falltergeist\\
+Copy libfalltergeist.dll to falltergeist\lib\libfalltergeist\\
+Copy libfalltergeist\src to falltergeist\lib\libfalltergeist\\
+Copy libfalltergeist\libfalltergeist.h to falltergeist\lib\libfalltergeist\\
+Create falltergeist\build directory, launch cmd.exe, go to falltergeist\build\\
+Execute the following commands\\
+cmake -G"MinGW Makefiles" .. \\
+mingw32-make \\
+# Copy libfalltergeist.dll to falltergeist\build\\
+# Get fallout2\\
+For example you can buy it at gog.com .
+# Copy critter.dat and master.dat to the same directory as falltergeist.exe
+or to C:\Users\Username\.falltergeist
+
+
