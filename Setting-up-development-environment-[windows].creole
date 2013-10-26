@@ -51,7 +51,7 @@ You should extract downloaded archive to a directory of your choice and put
 path to that directory to **%SDLDIR%** \\
 But maybe it'll be easier to just compile the library.\\
 \\
-# Get cmake here http://cmake.org.\\
+# Get cmake here http://cmake.org . \\
 Install cmake and add it's home dir to %PATH%\\
 \\
 # Get libfalltergeist.\\
