@@ -21,9 +21,9 @@ To launch msys run msys\msys.bat\\
 #Show msys where mingw is.\\
 Go to msys\etc and create fstab file there.\\
 Add the following line there\\
-<your_mingw_homedir> /mingw\\
+{{{<your_mingw_homedir> /mingw\\}}}
 If you extracted mingw to c:\mingw then it would be\\
-c:\mingw /mingw\\
+{{{c:\mingw /mingw\\}}}
 \\
 # Get SDL 1.2 (not 2.0)
 Sdl can be found here http://libsdl.org . \\
@@ -35,9 +35,9 @@ Download sources from the official site,
 extract them to a directory of your choice and then launch msys and
 go to that directory.\\
 There execute 3 following commands\\
-./configure --prefix=/mingw\\
-make\\
-make install\\
+{{{./configure --prefix=/mingw\\}}}
+{{{make\\}}}
+{{{make install\\}}}
 Then you should set %SDLDIR% environment variable to mingw home directory.\\
 c:\mingw for example.\\
 \\
