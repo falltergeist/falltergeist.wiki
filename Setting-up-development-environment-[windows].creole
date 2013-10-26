@@ -10,7 +10,7 @@ Or this if you have 32 bit Windows http://sourceforge.net/projects/mingw-w64/fil
 If you want the latest build then remember that it is important that you chose posix threads and sjlj exceptions. 
 It is for 4.8 at least.\\
 Download mingw and uncompress it to a directory of your choice. \\
-Add subdirectory bin of that directory to %PATH% environment variable.
+Add subdirectory bin of that directory to {{{%PATH%}}} environment variable.
 If you exracted mingw ot c:\mingw, then you path shoud contain c:\mingw\bin now.\\
 \\
 # Get Msys\\
@@ -19,7 +19,7 @@ Exract msys to a directory of your choice. \\
 To launch msys run msys\msys.bat\\
 \\
 #Show msys where mingw is.\\
-Go to msys\etc and create fstab file there.\\
+Go to msys\etc and create **fstab** file there.\\
 Add the following line there\\
 {{{<your_mingw_homedir> /mingw\\}}}
 If you extracted mingw to c:\mingw then it would be\\
@@ -52,7 +52,7 @@ path to that directory to **%SDLDIR%** \\
 But maybe it'll be easier to just compile the library.\\
 \\
 # Get cmake here http://cmake.org . \\
-Install cmake and add it's home dir to %PATH%\\
+Install cmake and add it's home dir to **%PATH%**\\
 \\
 # Get libfalltergeist.\\
 \\
