@@ -17,12 +17,14 @@ If you exracted mingw ot c:\mingw, then you path shoud contain c:\mingw\bin now.
 Msys is a set of tools which will help you compile sdl. You can get it here http://sourceforge.net/projects/mingw-w64/files/External%20binary%20packages%20%28Win64%20hosted%29/MSYS%20%2832-bit%29/. Or somewhere else :).\\
 Exract msys to a directory of your choice. \\
 To launch msys run msys\msys.bat\\
+\\
 #Show msys where mingw is.\\
 Go to msys\etc and create fstab file there.\\
 Add the following line there\\
 <your_mingw_homedir> /mingw\\
 If you extracted mingw to c:\mingw then it would be\\
 c:\mingw /mingw\\
+\\
 # Get SDL 1.2 (not 2.0)
 Sdl can be found here http://libsdl.org . \\
 Download source files, you will compile the library yourself.\\
@@ -51,7 +53,8 @@ But maybe it'll be easier to just compile the library.\\
 \\
 # Get cmake here http://cmake.org.\\
 Install cmake and add it's home dir to %PATH%
-# Get libfalltergeist.\\\\
+# Get libfalltergeist.\\
+\\
 # Compile libfalltergeist\\
 This part is a bit tricky. libfalltergeist has zlib as a dependency. And,
 though mingw has zlib included cmake won't be able to find it.\\
