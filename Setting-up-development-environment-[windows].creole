@@ -81,7 +81,8 @@ Execute the following commands\\
 {{{cmake -G"MinGW Makefiles" ..}}} \\
 {{{mingw32-make }}}\\
 \\
-# Copy libfalltergeist.dll to falltergeist\build\\
+# Copy necessary dll files to falltergeist\build\\
+You should copy libfalltergeist.dll and probably zlib1.dll and maybe SDL.dll\\
 \\
 # Get fallout2\\
 For example you can buy it at gog.com .\\
