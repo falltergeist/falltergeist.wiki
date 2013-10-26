@@ -66,8 +66,8 @@ Then create build directory inside libfalltergeist, launch cmd.exe
 and go to libfalltergeist\build .\\
 Then execute the following command\\
 {{{cmake -G"MinGW Makefiles" -DZLIB_INCLUDE_DIR:String=<path_to_directory_containing_zlib.h> -DZLIB_LIBRARY:String=<path_to_zlib_dll_file> ..}}} \\
-For example if zlib.h is inside c:\mingw\x86_64-w64-mingw32 and zlib1.dll is inside d:\mingw\opt\bin the you should insert the following command
-{{{cmake -G"MinGW Makefiles" -DZLIB_INCLUDE_DIR:String=c:\mingw\x86_64-w64-mingw32 -DZLIB_LIBRARY:String=d:\mingw\opt\bin\zlib1.dll ..}}} \\
+For example if zlib.h is inside c:\mingw\x86_64-w64-mingw32 and zlib1.dll is inside c:\mingw\opt\bin the you should insert the following command
+{{{cmake -G"MinGW Makefiles" -DZLIB_INCLUDE_DIR:String=c:\mingw\x86_64-w64-mingw32 -DZLIB_LIBRARY:String=c:\mingw\opt\bin\zlib1.dll ..}}} \\
 Then execute mingw32-make \\
 If everything went fine, libfalltergeist.dll should appear in libfalltergeist\build\\
 \\
