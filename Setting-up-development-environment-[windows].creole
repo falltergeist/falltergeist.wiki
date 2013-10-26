@@ -85,7 +85,7 @@ Execute the following commands\\
 You should copy **libfalltergeist.dll** and probably **zlib1.dll** and maybe **SDL.dll**\\
 \\
 # Get fallout2\\
-For example you can buy it at gog.com .\\
+For example you can buy it at http://gog.com .\\
 \\
 # Copy critter.dat and master.dat to the same directory as falltergeist.exe
 or to C:\Users\Username\.falltergeist
