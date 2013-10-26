@@ -35,10 +35,10 @@ Download sources from the official site,
 extract them to a directory of your choice and then launch msys and
 go to that directory.\\
 There execute 3 following commands\\
-{{{./configure --prefix=/mingw\\}}}
-{{{make\\}}}
-{{{make install\\}}}
-Then you should set %SDLDIR% environment variable to mingw home directory.\\
+{{{./configure --prefix=/mingw}}}\\
+{{{make}}}\\
+{{{make install}}}\\
+Then you should set **%SDLDIR%** environment variable to mingw home directory.\\
 c:\mingw for example.\\
 \\
 # Get already built SDL\\
@@ -48,7 +48,7 @@ You can find compiled library for 64 bit systems here
 http://sourceforge.net/projects/mingw-w64/files/External%20binary%20packages%20%28Win64%20hosted%29/SDL/ \\
 For 32 bit system it is on libsdl.org (you want development libraries for mingw32)\\
 You should extract downloaded archive to a directory of your choice and put
-path to that directory to %SDLDIR% \\
+path to that directory to **%SDLDIR%** \\
 But maybe it'll be easier to just compile the library.\\
 \\
 # Get cmake here http://cmake.org.\\
@@ -65,9 +65,9 @@ It can be zlib.dll or zlib1.dll or something like that.\\
 Then create build directory inside libfalltergeist, launch cmd.exe
 and go to libfalltergeist\build .\\
 Then execute the following command\\
-cmake -G"MinGW Makefiles" -DZLIB_INCLUDE_DIR:String=<path_to_directory_containing_zlib.h> -DZLIB_LIBRARY:String=<path_to_zlib_dll_file> .. \\
+{{{cmake -G"MinGW Makefiles" -DZLIB_INCLUDE_DIR:String=<path_to_directory_containing_zlib.h> -DZLIB_LIBRARY:String=<path_to_zlib_dll_file> ..}}} \\
 For example if zlib.h is inside c:\mingw\x86_64-w64-mingw32 and zlib1.dll is inside d:\mingw\opt\bin the you should insert the following command
-cmake -G"MinGW Makefiles" -DZLIB_INCLUDE_DIR:String=c:\mingw\x86_64-w64-mingw32 -DZLIB_LIBRARY:String=d:\mingw\opt\bin\zlib1.dll .. \\
+{{{cmake -G"MinGW Makefiles" -DZLIB_INCLUDE_DIR:String=c:\mingw\x86_64-w64-mingw32 -DZLIB_LIBRARY:String=d:\mingw\opt\bin\zlib1.dll ..}}} \\
 Then execute mingw32-make \\
 If everything went fine, libfalltergeist.dll should appear in libfalltergeist\build\\
 \\
