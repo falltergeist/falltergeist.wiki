@@ -21,9 +21,9 @@ To launch msys run msys\msys.bat\\
 #Show msys where mingw is.\\
 Go to msys\etc and create **fstab** file there.\\
 Add the following line there\\
-{{{<your_mingw_homedir> /mingw\\}}}
+{{{<your_mingw_homedir> /mingw}}}\\
 If you extracted mingw to c:\mingw then it would be\\
-{{{c:\mingw /mingw\\}}}
+{{{c:\mingw /mingw}}}\\
 \\
 # Get SDL 1.2 (not 2.0)
 Sdl can be found here http://libsdl.org . \\
