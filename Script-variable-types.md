@@ -1,0 +1,6 @@
+ * DVARS - Local procedure variables [not saving]
+ * SVARS - Global script variables [not saving]
+ * LVARS - Local script variables [saving]
+ * EVARS - Exported scripts variables [not saving]
+ * MVARS - Map global variables [saving]
+ * GVARS - Game global variables [saving]
