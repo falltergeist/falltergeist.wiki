@@ -1,3 +1,7 @@
+# Discussion
+
+See #97.
+
 # Sections
 
 # Available options
