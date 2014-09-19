@@ -8,6 +8,6 @@ See [#97](https://github.com/alexeevdv/falltergeist/issues/97).
 
 **OPTION**  | **VALUE TYPE** | **DESCRIPTION**
 ------------- | :-------------: | ---------------
-screen_width  | int |
-screen_height | int |
+screen_width  | int | screen width in pixels
+screen_height | int | screen height in pixels
 renderer | string | sdl or opengl
