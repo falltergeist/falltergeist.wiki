@@ -4,13 +4,16 @@ See [#97](https://github.com/alexeevdv/falltergeist/issues/97).
 
 # Sections
 
-# Available options
+## [video]
 
 **OPTION**  | **VALUE TYPE** | **DESCRIPTION**
 ------------- | :-------------: | ---------------
-screen_width  | int | screen width in pixels
-screen_height | int | screen height in pixels
-fullscreen | bool | window or fullscreen
+width  | int | screen width in pixels
+height | int | screen height in pixels
 renderer | string | sdl or opengl
-use_sound | string | yes or no
-startup_location | string | location name
+
+## [audio]
+
+**OPTION**  | **VALUE TYPE** | **DESCRIPTION**
+------------- | :-------------: | ---------------
+enabled | bool | use audio or not
