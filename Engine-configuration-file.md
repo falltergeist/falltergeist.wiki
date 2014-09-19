@@ -1,6 +1,6 @@
 # Discussion
 
-See #97.
+See [#97](https://github.com/alexeevdv/falltergeist/issues/97).
 
 # Sections
 
