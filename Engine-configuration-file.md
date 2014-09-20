@@ -6,14 +6,14 @@ See [#97](https://github.com/alexeevdv/falltergeist/issues/97).
 
 ## [video]
 
-**OPTION**  | **VALUE TYPE** | **DESCRIPTION**
-------------- | :-------------: | ---------------
-width  | int | screen width in pixels
-height | int | screen height in pixels
-renderer | string | sdl or opengl
+**OPTION**  | **VALUE TYPE** | **DESCRIPTION** | **DEFAULT**
+------------- | :-------------: | --------------- | ---
+width  | int | screen width in pixels | 640
+height | int | screen height in pixels | 480
+renderer | string | sdl or opengl | sdl
 
 ## [audio]
 
-**OPTION**  | **VALUE TYPE** | **DESCRIPTION**
-------------- | :-------------: | ---------------
-enabled | bool | use audio or not
+**OPTION**  | **VALUE TYPE** | **DESCRIPTION** | **DEFAULT**
+------------- | :-------------: | --------------- | -----
+enabled | bool | use audio or not | no
