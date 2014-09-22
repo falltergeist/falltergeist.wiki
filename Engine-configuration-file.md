@@ -30,17 +30,19 @@ init_location | string | location where game starts | klamall
 
 Logger configuration.
 
-Available levels are:
+Available severity levels (in order of increasing severity):
 
-1. **debug**
-2. **info**
-3. **warning**
-4. **error**
-5. **critical**
+1. **debug** &mdash; low-level information for developers;
+2. **info** &mdash; generic (useful) information about program operation;
+3. **warning** &mdash; unexpected condition, but not necessary an error;
+4. **error** &mdash; an error fatal for the current operation, but not for the functioning of the whole system;
+5. **critical** &mdash; a severe error which results in immediate program termination.
+
+Logger's severity level determines which messages are output; only messages that severity level or higher will be displayed.
 
 **OPTION**  | **VALUE TYPE** | **DESCRIPTION** | **DEFAULT**
 ------------- | :-------------: | --------------- | -----
-level | string | level to determine the visibility of logger messages | info
+level | string | severity level to determine the visibility of logger messages | info
 colors | bool | colorize logger output (not available on some platfroms) | yes
 
 
