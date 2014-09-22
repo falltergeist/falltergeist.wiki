@@ -36,7 +36,7 @@ Available severity levels (in order of increasing severity):
 2. **info** &mdash; generic (useful) information about program operation;
 3. **warning** &mdash; unexpected condition, but not necessary an error;
 4. **error** &mdash; an error fatal for the current operation, but not for the functioning of the whole system;
-5. **critical** &mdash; a severe error which results in immediate program termination.
+5. **critical** &mdash; a severe error, which results in immediate program termination.
 
 Logger's severity level determines which messages are output; only messages that severity level or higher will be displayed.
 
