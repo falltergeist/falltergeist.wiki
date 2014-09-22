@@ -38,7 +38,7 @@ Available severity levels (in order of increasing severity):
 4. **error** &mdash; an error fatal for the current operation, but not for the functioning of the whole system;
 5. **critical** &mdash; a severe error, which results in immediate program termination.
 
-Logger's severity level determines which messages are logged; only messages at that severity level or higher will be displayed.
+Logger's severity level determines which messages are logged; only messages at that severity level or higher will be displayed. For example if the logging level is set to **error**, only **error** or **critical** messages will be displayed.
 
 **OPTION**  | **VALUE TYPE** | **DESCRIPTION** | **DEFAULT**
 ------------- | :-------------: | --------------- | -----
