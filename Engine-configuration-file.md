@@ -2,6 +2,20 @@
 
 See [#97](https://github.com/alexeevdv/falltergeist/issues/97).
 
+# Description
+Config file is a regular [INI](http://en.wikipedia.org/wiki/INI_file file) with case-insensitive property (keys) and section names. Lines starting with `#` and `;` are treated like comments and ignored.
+
+## Types
+
+Parser supports four value types:
+
+    **Type** | **Description**
+    :---------: | ---------------
+    bool        |  a boolean value; literal values `on`, `true`, `yes` are truthy, `off`, `false`, `no` are falsy
+    int           | signed integer
+    double    | floating value with optional exponent
+     string     | all values which was not parsed as the bool, int, or double.
+
 # Sections
 
 ## [video]
@@ -24,6 +38,7 @@ enabled | bool | use audio or not | no
 **OPTION**  | **VALUE TYPE** | **DESCRIPTION** | **DEFAULT**
 ------------- | :-------------: | --------------- | -----
 init_location | string | location where game starts | klamall
+force_location | bool | skip menu screen and go straight to the `init_location` | no
 
 
 ## [logger]
