@@ -37,7 +37,7 @@ enabled | bool | use audio or not | no
 
 **OPTION**  | **VALUE TYPE** | **DESCRIPTION** | **DEFAULT**
 ------------- | :-------------: | --------------- | -----
-init_location | string | location where game starts | klamall
+init_location | string | location where the game starts | klamall
 force_location | bool | skip menu screen and go straight to the `init_location` | no
 
 
