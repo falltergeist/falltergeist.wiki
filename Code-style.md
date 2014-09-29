@@ -28,3 +28,14 @@ There are three separate include sections. First section must contain headers fr
 ```
 
 Include names in second section must represent full path to file from "src" directory. For example: "../Engine/CrossPlatform.h" instead of "CrossPlatform.h"
+
+## Namespaces
+
+All Falltergeist code must be wrapped with Falltergeist namespace.
+
+```C++
+namespace Falltergeist
+{
+    // your code here
+}
+```
