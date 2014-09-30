@@ -39,6 +39,8 @@ enabled | bool | use audio or not | no
 ------------- | :-------------: | --------------- | -----
 init_location | string | location where the game starts | klamall
 force_location | bool | skip menu screen and go straight to the `init_location` | no
+display_fps | bool | whether to display FPS | yes
+display_mouse_position | bool | whether to display current mouse coordinates | yes
 
 
 ## [logger]
