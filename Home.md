@@ -1,5 +1,5 @@
 Welcome to the falltergeist wiki!
 
-* [[Setting up development environment [Windows] ]]
+* [[How to compile on Windows]]
 * [[Script variable types]]
 * [[Engine configuration file]]
