@@ -52,8 +52,8 @@ Create ```[build_root]/toolchain.txt``` file
 ```
 SET(CMAKE_SYSTEM_NAME Windows)
 
-SET(CMAKE_C_COMPILER   C:/Path/to/your/mingw/bin/gcc.exe)
-SET(CMAKE_CXX_COMPILER C:/Path/to/your/mingw/bin/g++.exe)
+SET(CMAKE_C_COMPILER   gcc.exe)
+SET(CMAKE_CXX_COMPILER g++.exe)
 
 SET(CMAKE_FIND_ROOT_PATH [ENTER YOUR BUILD_ROOT PATH]/dependencies)
 list(APPEND CMAKE_PREFIX_PATH ${CMAKE_FIND_ROOT_PATH})
