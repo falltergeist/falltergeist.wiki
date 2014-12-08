@@ -28,6 +28,9 @@
         * include
 
 ## Install ZLib
+  * Download dev package here: http://win32builder.gnome.org/packages/3.6/zlib-dev_1.2.7-1_win32.zip
+  * Unpack to ```<MinGW directory>```
+  * OR build yourself:
   * download ZLib sources http://zlib.net/zlib-1.2.8.tar.gz
   * Unpack archive to temp folder, for example, [build_root]/zlib/src
   * Open CMake-gui
