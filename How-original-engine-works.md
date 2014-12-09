@@ -4,7 +4,7 @@ Different details about original fallout2.exe mechanics will be posted here.
 
 In Fallout, there were objects. Each object had numeric ID, it could be created and deleted with scripts.
 Critters, walls, scenery, items - are all objects. Some objects had inventories. When item object is placed into an inventory, it actually remains unchanged, but a "link" is created between it and an inventory. 
-There were containers - items which could, in turn, contain other items (bags). They were present in Fallout 1, but removed in Fallout 2 (if you try to add them via mods - they are bugged).
+There were containers - items which could, in turn, contain other items. Most containers sit on the ground and cannot be moved, while others (bags) can be picked up. Bags were present in Fallout 1, but removed in Fallout 2 (if you try to add them via mods - they are bugged).
 
 Following information was gathered from personal experience fiddling with inventories with scripts and save editors.
 
