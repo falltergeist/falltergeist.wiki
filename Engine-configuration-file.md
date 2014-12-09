@@ -24,7 +24,6 @@ Parser supports four value types:
 ------------- | :-------------: | --------------- | ---
 width  | int | screen width in pixels | 640
 height | int | screen height in pixels | 480
-renderer | string | sdl or opengl | sdl
 
 ## [audio]
 
