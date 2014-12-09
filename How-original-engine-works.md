@@ -23,7 +23,7 @@ Inventory presumably is an array of **links**.
     1. Delete new object from memory
   1. In other cases (weapons, misc items, etc.)
     1. Compare "chargeCount" and "chargePid" properties of new and existing objects
-    1. If they match, increment chargeCount of existing item by 1 (or by number of items in stack if you drag from other inventory directly), delete new object from memory
+    1. If they match, increment link.count of existing item by 1 (or by number of items in stack if you drag from other inventory directly), delete new object from memory
     1. If they don't match, create a new Link and place new object there
 1. If no item with the same PID found, create a new Link with object
 
