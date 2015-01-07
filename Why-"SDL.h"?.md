@@ -18,4 +18,4 @@ Also, a third form exists and is used when the #include directive doesn't match 
 
 ## Notice
 
-Real wold example when `#include <SDL.h>` will not work still not found.
+Real world example when `#include <SDL.h>` will not work still not found.
