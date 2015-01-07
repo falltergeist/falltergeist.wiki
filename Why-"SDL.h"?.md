@@ -15,3 +15,5 @@ The sequence of characters between < and > uniquely refer to a header, which isn
 If the #include "file" form is used, the implementation first looks for a file of the given name, if supported. If not (supported), or if the search fails, the implementation behaves as though the other (#include <file>) form was used.
 
 Also, a third form exists and is used when the #include directive doesn't match either of the forms above. In this form, some basic preprocessing (such as macro expansion) is done on the "operands" of the #include directive, and the result is expected to match one of the two other forms.
+
+Notice that real wold example when `#include <SDL.h>` wan't be worked still not found.
