@@ -1,8 +1,6 @@
 # How pickpocket works in Fallout 2
 
-
-(pseudo-code deduced from Fallout2.exe code)
-
+```
     function is_steal_success(thief, mark, item) 
     {
         chance_mod = 1 - steal_counter
@@ -41,5 +39,6 @@
         else
             return true
     }
+```
 
 *steal_counter* is apparently how many items you have stolen in one steal attempt.
