@@ -41,3 +41,5 @@
         else
             return true
     }
+
+*steal_counter* is apparently how many items you have stolen in one steal attempt.
