@@ -16,4 +16,4 @@ If the #include "file" form is used, the implementation first looks for a file o
 
 Also, a third form exists and is used when the #include directive doesn't match either of the forms above. In this form, some basic preprocessing (such as macro expansion) is done on the "operands" of the #include directive, and the result is expected to match one of the two other forms.
 
-Notice that real wold example when `#include <SDL.h>` wan't be worked still not found.
+Notice that real wold example when `#include <SDL.h>` won't be worked still not found.
