@@ -43,4 +43,4 @@
 
 * *steal_counter* is apparently how many items you have stolen in one steal attempt.
 
-* This function is only run when stealing from critters, not from containers.
+* This function is not run when stealing from containers, knocked out critters or corpses.
