@@ -14,4 +14,6 @@ How tested:
 
 Result ranges:
 * 35 tiles from the front w/o using sneak
-* either 23 or 8 tiles from the front when using sneak (couldn't see a pattern, it's like either you have been seen by the critter when you turned on sneak or not) 
+* either 23 or 8 tiles from the front when using sneak (couldn't see any pattern) 
+* 7 tiles from back w/o sneak
+* 4 tiles from back using sneak
