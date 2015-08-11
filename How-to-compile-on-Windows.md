@@ -19,6 +19,7 @@
 ## Install libSDL
  * download SDL https://www.libsdl.org/release/SDL2-devel-2.0.3-mingw.tar.gz
  * download SDL_mixer https://www.libsdl.org/projects/SDL_mixer/release/SDL2_mixer-devel-2.0.0-mingw.tar.gz
+ * download SDL_image https://www.libsdl.org/projects/SDL_image/release/SDL2_image-devel-2.0.0-mingw.tar.gz
  * unpack **i686-w64-mingw32** folder from archives to ```<build_root>/dependencies``` folder
  * you should get
    * [build_root]
