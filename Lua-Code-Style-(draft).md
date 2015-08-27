@@ -11,11 +11,9 @@ https://github.com/Olivine-Labs/lua-style-guide
 
 - Use (number to be determined..) spaces for indentation, no tabs.
 - All binary operators (including assignment) should have spaces around them (though, spaces around * and / are optional): `(a + b)*(c % d)/2`, `offset = obj.size()`, `damage = damage + weapon.minDmg()`.
-- Space should be placed after all control keywords (like *if*, *for*), after comma in argument lists (not before), after semicolon in *for*:
+- Space should be placed after comma in argument lists (not before):
 ```
-for k, item in pairs(items) do
   item:doSomeStuff(x, y + z, 1231, "stuff")
-end
 ```
 (to be continued...)
 
