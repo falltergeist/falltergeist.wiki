@@ -2,7 +2,7 @@
 
 See [#97](https://github.com/falltergeist/falltergeist/issues/97).
 
-**Warning!** Some info below is outdated. Config is not in Lua script format and some new settings were added.
+**Warning!** Some info below is outdated. Config is now in Lua script format and some new settings were added.
 
 
 # Description
