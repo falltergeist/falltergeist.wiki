@@ -68,7 +68,17 @@ for (auto it = items.begin(); it != items.end(); ++it)
 - Ampersand in type specifier should be next to the type name, not variable name. Use `const Point& position()` not `const Point &position()`.
 
 
+## Identifiers
+
+- All class and namespace names should be in CamelCase (starts with capital letter). Example: `Falltergeist::Game::GenericSceneryObject`.
+- All class members, functions and variables should be named in camelCase (starts with lowercase letter).
+- Names of all protected and private members of classes (methods and properties) should start with underscore: `std::string _name;`, `void _generateUi();`.
+- All setter methods should be named *setPropertyName()*, where "PropertyName" corresponds to some private or protected member (for *_firstName* it will be *setFirstName()*). Similarly, all getters should follow the same principle, but without the "get": *firstName()*, *inventorySize()*, etc.
+
+
 ## Code structure
 
 - Each class should be declared and defined in it's own .h/.cpp files.
 - Namespace of the class should follow the path to the file. For example, `Falltergeist::Game::Object` class belongs to `_src/Game/Object.h` header.
+- Avoid using unscoped enums for sets of constants, use *enum class* instead.
+- Avoid using public member variables. Use private/protected variables with getter and setter.
