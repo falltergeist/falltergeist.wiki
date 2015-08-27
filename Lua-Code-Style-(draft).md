@@ -1,9 +1,10 @@
 ## Sources
 
 As a starting point, you can read following guides (they contain not only style guide, but some common idioms):
-http://lua-users.org/wiki/LuaStyleGuide
-https://code.google.com/p/corsix-th/wiki/CodingConventions#Lua_code
-https://github.com/Olivine-Labs/lua-style-guide
+
+http://lua-users.org/wiki/LuaStyleGuide   
+https://code.google.com/p/corsix-th/wiki/CodingConventions#Lua_code    
+https://github.com/Olivine-Labs/lua-style-guide 
 
 
 ## Code formatting
@@ -26,5 +27,6 @@ end
 
 
 Recommended read:
-http://www.lua.org/manual/5.1/manual.html
-http://www.lua.org/pil/contents.html
+
+http://www.lua.org/manual/5.1/manual.html    
+http://www.lua.org/pil/contents.html     
