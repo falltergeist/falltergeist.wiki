@@ -1,6 +1,9 @@
 # Discussion
 
-See [#97](https://github.com/alexeevdv/falltergeist/issues/97).
+See [#97](https://github.com/falltergeist/falltergeist/issues/97).
+
+**Warning!** Some info below is outdated. Config is not in Lua script format and some new settings were added.
+
 
 # Description
 Config file is a regular [INI](http://en.wikipedia.org/wiki/INI_file file) with case-insensitive property (keys) and section names. Lines starting with `#` and `;` are treated like comments and ignored.
