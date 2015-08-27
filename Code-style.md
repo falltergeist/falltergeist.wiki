@@ -39,3 +39,18 @@ namespace Falltergeist
     // your code here
 }
 ```
+
+## Code formatting
+
+- Use 4 spaces for indentation, no tabs.
+- Opening braces should be on the next line, on the same level with closing braces.
+- Indent function bodies and code blocks. Don't indent namespace blocks.
+- "case" in switch blocks should be indented once. Case blocks should be indented twice, relative to opening brace of the switch block.
+- Bodies of control structures should always be enclosed in braces.
+- Ampersand in type specifier should be next to the type name, not variable name. Use `const Point& position()` not `const Point &position()`.
+
+
+## Code structure
+
+- Each class should be declared and defined in it's own .h/.cpp files.
+- Namespace of the class should follow the path to the file. For example, `Falltergeist::Game::Object` class belongs to `_src/Game/Object.h` header.
