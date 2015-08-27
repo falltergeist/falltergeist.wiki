@@ -1,10 +1,12 @@
 ### Explosives
 * How much damage each explosives produces?
-Anser:
-`Dynamite: 30-50 `
-`Plastic Explosive: 40-80`
+Anser:  
+`Dynamite: 30-50 `  
+`Plastic Explosive: 40-80`  
+
 * What event occurs when it explodes near the door in the ARTEMPLE? Is it some built in handler or script function?
-Answer:
+
+Answer:  
 ```
 procedure damage_p_proc begin
    variable Door;
@@ -16,7 +18,8 @@ procedure damage_p_proc begin
  end
 end
 ```
-* Is damage the same in all parts of explosion?
+
+* Is damage the same in all parts of explosion?   
 `Yes.`
 
 ### Pipboy
