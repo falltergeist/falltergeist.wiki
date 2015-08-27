@@ -46,7 +46,25 @@ namespace Falltergeist
 - Opening braces should be on the next line, on the same level with closing braces.
 - Indent function bodies and code blocks. Don't indent namespace blocks.
 - "case" in switch blocks should be indented once. Case blocks should be indented twice, relative to opening brace of the switch block.
-- Bodies of control structures should always be enclosed in braces.
+- Bodies of control structures should always be enclosed in braces. Example:
+```
+if (condition) 
+{
+    statement;
+}
+else
+{
+    statement;
+}
+```
+- All binary operators should have spaces around them: `(a + b) * (c % d) / 2`. Assignment and compound assignment operators should also be surrounded with spaces: `offset = obj.size()`, `damage += weapon.minDmg()`.
+- Space should be placed after all control keywords (like *if*, *for*), after comma in argument lists (not before), after semicolon in *for*:
+```
+for (auto it = items.begin(); it != items.end(); ++it)
+{
+    it->doSomeStuff(x, y + z, 1231, "stuff");
+}
+```
 - Ampersand in type specifier should be next to the type name, not variable name. Use `const Point& position()` not `const Point &position()`.
 
 
