@@ -82,3 +82,8 @@ for (auto it = items.begin(); it != items.end(); ++it)
 - Namespace of the class should follow the path to the file. For example, `Falltergeist::Game::Object` class belongs to `_src/Game/Object.h` header.
 - Avoid using unscoped enums for sets of constants, use *enum class* instead.
 - Avoid using public member variables. Use private/protected variables with getter and setter.
+
+
+## Preprocessor macros
+
+Don't use preprocessor for constants and function-like macros. Use enum classes and normal functions (inline, if needed) instead.
