@@ -28,3 +28,5 @@ Recommended read:
 
 http://www.lua.org/manual/5.1/manual.html    
 http://www.lua.org/pil/contents.html     
+http://lua-users.org/wiki/LuaModuleFunctionCritiqued
+http://hisham.hm/2014/01/02/how-to-write-lua-modules-in-a-post-module-world/
