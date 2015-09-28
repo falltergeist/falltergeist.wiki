@@ -12,6 +12,13 @@
  * Run installation process.
  * Add ```<MinGW directory>/bin``` to your **%PATH%** system variable.
 
+## OR Install MinGW via MSYS2
+ * Follow installation instructions at http://msys2.github.io/
+ * Run MSYS2 Shell from start menu
+ * Install MinGW: `pacman -S mingw64/mingw-w64-x86_64-gcc mingw64/mingw-w64-x86_64-gdb` (if you use 32-bit version, you need "i686" instead of "x86_64" in all package names)
+ * Install SDL: `pacman -S mingw64/mingw-w64-x86_64-SDL2 mingw64/mingw-w64-x86_64-SDL2_image mingw64/mingw-w64-x86_64-SDL2_mixer`
+ * Install Luajit: `pacman -S mingw64/mingw-w64-x86_64-luajit-git`
+
 ## Install CMake
  * Download latest CMake from  http://www.cmake.org/download/
  * Install CMake. Don't forget add CMake to **%PATH%**.
