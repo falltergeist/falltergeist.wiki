@@ -11,7 +11,7 @@ All header files should have ```#define``` guards to prevent multiple inclusion.
 #endif  // FALLTERGEIST_CLASSNAME_H
 ```
 
-## Names and Order of Includes
+## Order of Includes
 
 There are three separate include sections. First section must contain headers from C++ distribution. Second section must contain Falltergeist headers. Third section is for third party headers
 
@@ -28,6 +28,11 @@ There are three separate include sections. First section must contain headers fr
 ```
 
 Include names in second section must represent full path to file from "src" directory. For example: "../Engine/CrossPlatform.h" instead of "CrossPlatform.h"
+
+## Headers
+
+In all header files, only include the absolute minimum of other headers. Try to use forward-declarations instead of including headers for related classes, when you only work with pointers or references to those classes. This should make your compiling much faster during development.
+
 
 ## Namespaces
 
