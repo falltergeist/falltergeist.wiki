@@ -7,7 +7,7 @@
 * NO copyrighted content.
 * Support for as much platforms as possible.
 * Full support of Fallout 2 content and features at **1.0** milestone.
-* Modding support (scripting and UI customization).
+* Basic modding support (scripting and UI customization) at 1.0.
 
 
 ### Priorities
@@ -19,6 +19,10 @@
 
 ### Future Goals (after 1.0)
 
-* Fallout 1 support.
-* Partial Sfall support (popular features and VM opcodes).
+* Fallout 1 support as top priority after 1.0.
+* Partial Sfall support for easier porting of popular mods like RP, Megamod, FoN (required features and VM opcodes).
+* Improve code and extend modding capabilities after modders feedback.
+* New text-based maps format (Lua, JSON, YAML, etc).
+* Support for much larger maps (to "merge" city parts into one large map or create new large locations).
+* New Mapper with main focus on productivity (copy-paste, multi-select, templates).
 * New UI for mobile devices.
