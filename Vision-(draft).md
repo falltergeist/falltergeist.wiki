@@ -17,6 +17,14 @@
 * Small number of dependencies.
 
 
+### Scripting Support
+
+* Lua was chosen as a scripting engine for the project. It's very small, easy to read and learn, battle-proven (STALKER, WoW, tons of other games use it), fast (with *luajit*).
+* Lua scripts should be used to "orchestrate" engine components and shape the game itself on highest level:
+  * All UI: composition of UI components for each state, their properties, mouse/keyboard interaction, integration with game logic.
+  * High-level game logic: critter actions and queues (using objects, skills, containers, attacking, explosions, etc.), barter system, combat system, damage/toHit/visibility/etc. calculations, critical tables, World Map, random encounters...
+
+
 ### Future Goals (after 1.0)
 
 * Fallout 1 support as top priority after 1.0.
