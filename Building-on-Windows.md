@@ -20,7 +20,7 @@
 ## Install dependencies via Conan
  * Install Conan via installer from https://www.conan.io/
  * cd to your build directory (where `CMakeCache.txt` will be generated when you run CMake)
- * conan install <project_root_path> ..\..\ -s arch=<x86|x86_64> -s build_type=<Debug|Release> --build=missing
+ * `conan install <project_root_path> -s arch=<x86|x86_64> -s build_type=<Debug|Release> --build=missing`
  * Repeat the above 2 steps for each build folder if you want to use several configurations (Visual Studio allows this)
 
 ## OR install dependencies manually
