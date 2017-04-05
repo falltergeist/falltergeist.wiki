@@ -1,3 +1,7 @@
+## No warnings
+
+No warnings are allowed in the code (for all supported compilers). Warnings often indicate bugs in your code and we should always take care of those up front to avoid bugs in future.
+
 ## The #define Guard
 
 All header files should have ```#define``` guards to prevent multiple inclusion. The format of the symbol name should be ```FALLTERGEIST_<CLASSNAME>_H```.
