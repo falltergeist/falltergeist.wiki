@@ -6,6 +6,22 @@
  * Earlier versions are not supported!
  * You need C++ support.
 
+## OR install MSYS2 (MinGW-64 build)
+ * Download latest MSYS2 from https://www.msys2.org/
+ * Install MSYS2
+ * Run `<path_to_msys2_folder>\msys<32|64>\msys2_shell.bat`
+ * Update the package database and core system packages: `pacman -Syu`
+ * Repeat previous step until `pacman` says there are no packages to update
+ * Install MinGW-64:
+   * For 32-bit target run `pacman -S mingw-w64-i686-toolchain`
+   * For 64-bit target run `pacman -S mingw-w64-x86_64-toolchain`
+ * Install CMake:
+   * For 32-bit target run `pacman -S mingw32/mingw-w64-i686-cmake`
+   * For 64-bit target run `pacman -S mingw64/mingw-w64-x86_64-cmake`
+ * Add path of MinGW-64 executables to **%PATH%**:
+   * For 32-bit target add to **%PATH%** `<path_to_msys2_folder>\msys32\mingw32\bin`
+   * For 64-bit target add to **%PATH%** `<path_to_msys2_folder>\msys64\mingw64\bin`
+
 ## Install any windows git client
   * https://git-for-windows.github.io/
 
@@ -70,6 +86,27 @@ Sadly, cmake searches for zlib in strange locations on windows. So you need to e
   * Copy 'include' and 'lib' folders to %PROGRAMFILES%/zlib
   * Copy zlib1.dll from archive to [build_root]/out/ (overwriting, if needed)
 
+## OR install dependencies via MSYS2 (MinGW-64 build)
+
+ ### SDL2
+   * For 32-bit target run `pacman -S mingw32/mingw-w64-i686-SDL2`
+   * For 64-bit target run `pacman -S mingw64/mingw-w64-x86_64-SDL2`
+ ### SDL2_mixer
+   * For 32-bit target run `pacman -S mingw32/mingw-w64-i686-SDL2_mixer`
+   * For 64-bit target run `pacman -S mingw64/mingw-w64-x86_64-SDL2_mixer`
+ ### SDL2_image
+   * For 32-bit target run `pacman -S mingw32/mingw-w64-i686-SDL2_image`
+   * For 64-bit target run `pacman -S mingw64/mingw-w64-x86_64-SDL2_image`
+ ### GLEW
+   * For 32-bit target run `pacman -S mingw32/mingw-w64-i686-glew`
+   * For 64-bit target run `pacman -S mingw64/mingw-w64-x86_64-glew`
+ ###  GLM
+   * For 32-bit target run `pacman -S mingw32/mingw-w64-i686-glm`
+   * For 64-bit target run `pacman -S mingw64/mingw-w64-x86_64-glm`
+ ### zlib
+   * For 32-bit target run `pacman -S mingw32/mingw-w64-i686-zlib`
+   * For 64-bit target run `pacman -S mingw64/mingw-w64-x86_64-zlib`
+
 ## Build using Visual Studio 2017
   * Open Visual Studio
   * File -> Open -> Folder, select Falltergeist project root, CMakeLists.txt should be automatically detected
@@ -85,6 +122,14 @@ Sadly, cmake searches for zlib in strange locations on windows. So you need to e
   * This should produce VS Solution and project files.
   * Open falltergeist.sln with Visual Studio and build (i recommend selecting Release build first).
   * Copy [build_root]/build/(Release|Debug)/falltergeist.exe to [build_root]/out/
+
+## OR build using MinGW-64
+  * Create [build_root]/build folder
+  * Run git-bash, or cmd.exe, or whatever, and go to [build_root]/build
+  * run `cmake .. -DCMAKE_BUILD_TYPE=<Debug|Release> -G "MinGW Makefiles"` (you only need to do this once)
+  * This should produce Makefile and project files
+  * run `mingw32-make`
+  * Copy [build_root]/build/falltergeist.exe to [build_root]/out/
 
 ## Get Fallout 2
 For example you can buy Fallout at
