@@ -10,7 +10,7 @@
             if (is_standing_in_front(thief, mark)
                 chance_mod -= 25
         }
-        if (unknown_8bit_property_of(mark) & 3) // couldn't deduce this condition yet
+        if (critter_state(mark) & (DAM_KNOCKED_OUT | DAM_KNOCKED_DOWN))
             chance_mod += 20 
         success_chance = steal_skill(thief) + chance_mod
         if (success_chance > 95) 
