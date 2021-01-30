@@ -20,12 +20,12 @@
         else 
             roll_result = roll_vs_skill(success_chance, stat_critical_chance(thief))
             
-        if (roll_result == CRITICAL_SUCCESS) 
+        if (roll_result == CRITICAL_SUCCESS)
             return true
-        if (roll_result != FAIL) 
+        if (roll_result != CRITICAL_FAILURE)
         {
             if (is_critter(mark))
-                catch_chance = steal_skill(mark)
+                catch_chance = steal_skill(mark) - chance_mod
             else
                 catch_chance = 30 - chance_mod
             mark_roll_result = roll_vs_skill(catch_chance, 0)
